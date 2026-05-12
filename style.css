@@ -1,0 +1,20 @@
+#clock{
+    text-align: center;
+    display: flex;
+    padding-top: 250px;
+    justify-content: center;
+    color: #aaa;
+    font-size: 50px;
+}
+
+#clock,text{
+    color: #f1f;
+}
+
+#clock:hover{
+    color: yellow;
+}
+
+body{
+    background: #141010;
+}
